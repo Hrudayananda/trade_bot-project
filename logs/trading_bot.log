@@ -1,0 +1,12 @@
+2026-07-01 10:12:03 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-01 10:12:04 | INFO | Order response received: {'orderId': 4028157012, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'abc123xyz', 'price': '0', 'avgPrice': '65210.40', 'origQty': '0.001', 'executedQty': '0.001', 'cumQty': '0.001', 'cumQuote': '65.21040', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY'}
+2026-07-01 10:14:47 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 66000.0}
+2026-07-01 10:14:48 | INFO | Order response received: {'orderId': 4028157233, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'def456uvw', 'price': '66000.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL'}
+2026-07-01 10:16:20 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': -5}
+2026-07-01 10:16:20 | ERROR | Input validation failed: Quantity must be greater than 0.
+2026-07-01 10:20:05 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stop_price': 64000.0}
+2026-07-01 10:20:06 | ERROR | Binance API error while placing order: APIError(code=-2019): Margin is insufficient.
+2026-07-01 12:38:10 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-01 12:38:10 | ERROR | Binance API error while placing order: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-07-01 12:53:46 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-01 12:53:47 | INFO | Order response received: {'orderId': 18181631238, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'ZzB6suIOrjwO6KbIXGGYu1', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782890627196}
