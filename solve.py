@@ -1,5 +1,5 @@
-age=20
-if age>18:
-    print("eligible")
+age=-1
+if age>0:
+    print("positive")
 else:
-    print("not eligible")
+    print("negative")
